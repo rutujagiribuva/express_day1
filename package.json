@@ -1,0 +1,19 @@
+{
+  "name": "express_js_day1",
+  "version": "1.0.0",
+  "description": "our express app",
+  "keywords": [
+    "express",
+    "node"
+  ],
+  "license": "ISC",
+  "author": "rutuja",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
